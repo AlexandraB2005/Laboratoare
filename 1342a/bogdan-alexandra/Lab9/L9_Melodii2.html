@@ -135,9 +135,9 @@ async function incarcaMelodii(file) {
   var mesaj = document.getElementById("mesajEroare");
   mesaj.innerHTML = "";
   try {
-    let raspuns = await fetch(file);
-    if (!raspuns.ok) {
-      throw new Error("Eroare la incarcarea fisierului (" + raspuns.status + ")");
+    let answer = await fetch(file);
+    if (!answer.ok) {
+      throw new Error("Error (" + answer.status + ")");
     }
     let fileContent = await raspuns.text();
     document.getElementById("raw").innerHTML = fileContent;
