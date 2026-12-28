@@ -1,21 +1,57 @@
 function applyStyle() {
-    let currentStyle = localStorage.getItem("currentStyle") || "css/stil1.css";
-    document.getElementById("stil").setAttribute("href", currentStyle);
-    console.log(currentStyle);
+    let style = localStorage.getItem("currentStyle") || "css/stil1.css";
+    document.getElementById("stil").setAttribute("href", style);
+    console.log("stil actual:", style);
 }
 
 function changeStyle() {
-    let currentStyle = localStorage.getItem("currentStyle") || "css/stil1.css";
+    let style = localStorage.getItem("currentStyle") || "css/stil1.css";
 
-    if (currentStyle === "css/stil1.css") {
+    if (style === "css/stil1.css") {
         localStorage.setItem("currentStyle", "css/stil2.css");
-        console.log(currentStyle);
+        console.log("stil schimbat in stil2");
     } else {
         localStorage.setItem("currentStyle", "css/stil1.css");
-        console.log(currentStyle);
+        console.log( "stil schimbat in stil1");
     }
 
     applyStyle();
 }
 
 applyStyle();
+//  INTREBARE - vrem sa pastram stilul ales pentru toate paginile sau fiecare sa aiba istoricul lui de alegeri
+
+function applyBackground() {
+    let background = localStorage.getItem("currentBackground") || "default";
+    let mainElement = document.getElementById("main");
+    mainElement.setAttribute("class", background);
+}
+
+function changeBackground() {
+    let background = localStorage.getItem("currentBackground") || "default";
+    console.log("fundal actual:", background);
+
+  if (background === "default") {
+    localStorage.setItem("currentBackground", "background1");
+    console.log("fundal schimbat in background1");
+  }else {
+    localStorage.setItem("currentBackground", "default");
+    console.log("fundal schimbat in default");
+  }
+
+  applyBackground();
+  
+}
+// așteaptă să existe #main în pagină
+document.addEventListener("DOMContentLoaded", applyBackground);
+
+// Functie pentru schimbarea imaginii la hover
+function applyGrayFilter(imageElement) {
+    
+    imageElement.style.filter = "grayscale(100%)"; // Aplică efectul de gri
+}
+
+function applyColorFilter(imageElement) {
+    
+    imageElement.style.filter = "none"; // Elimină efectul de gri
+}

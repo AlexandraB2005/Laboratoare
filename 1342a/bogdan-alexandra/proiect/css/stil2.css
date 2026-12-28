@@ -72,6 +72,8 @@ nav a:hover {
     padding: 20px;
 }
 
+#main.background1 { background-color: #FAE5D3; }
+
 #main a {
     color: #873600;
 }

@@ -66,10 +66,12 @@ nav a:hover {
 }  
 
 /*  Sectiunea principala */
-#main {
+#main{
     background-color: #798EF6;
     padding: 20px;
 }
+#main.background1 { background-color: #7a82aa; }
+
 
 #main a {
     color: #0b1033;

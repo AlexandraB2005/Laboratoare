@@ -16,3 +16,7 @@ Hobby-uri alese
     Cafeaua de specialitate
 
 A 
+
+
+C
+- am avut o problema cu fundalul - cand schimbam din buton in se schimba initial si vizual si in local storage. daca apasai pe alta pagina se muta inapoi pe default vizual si in localStorage ramanea schimbat -> fix in loc de apelarea fc ca la background document.addEventListener("DOMContentLoaded", applyBackground); (asteapta sa se incarce elementul main si dp apeleaza functia)
