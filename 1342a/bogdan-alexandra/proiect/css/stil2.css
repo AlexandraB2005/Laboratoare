@@ -106,6 +106,7 @@ th, td {
 }
 
 th {
+    border-color: #FDF2E9;   /* linii deschise, ca să se vadă celulele unite din antet */
     background-color: #873600;
     color: #FDF2E9;
 }

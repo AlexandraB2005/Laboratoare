@@ -105,6 +105,7 @@ th, td {
 }
 
 th {
+    border-color: #DDE3FD;   /* linii deschise, ca să se vadă celulele unite din antet */
     background-color: #0A2299;
     color: #DDE3FD;
 }
@@ -118,5 +119,5 @@ footer {
     background-color: #0A2299;
     color: #DDE3FD;
     padding: 10px 20px;
-    text-align: center;
+    text-align: right;
 }
