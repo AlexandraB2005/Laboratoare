@@ -48,6 +48,23 @@ nav a:hover {
     color: #0A2299;
 }
 
+.button {
+    display: inline-block;  /* ca să se aplice padding-ul, ca la un buton */
+    padding: 10px 16px;
+    border-radius: 8px;
+    background-color: #183BF0;
+    border: 2px solid #0A2299;
+    color: #DDE3FD;
+    text-decoration: none;
+    cursor: pointer;   /* cursorul devine o mânuță la hover */     
+    font: inherit; 
+}
+
+.button:hover {
+    background-color: #DDE3FD;
+    color: #0A2299;
+}  
+
 /*  Sectiunea principala */
 #main {
     background-color: #798EF6;
