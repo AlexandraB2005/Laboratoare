@@ -55,3 +55,25 @@ function applyColorFilter(imageElement) {
     
     imageElement.style.filter = "none"; // Elimină efectul de gri
 }
+
+// Adauga cate un paragraf imediat inainte si imediat dupa tabelul cu cafele (doar la primul click)
+let addedParagraphs = false;
+
+function adaugaElement() {
+    
+    if (addedParagraphs) {
+        return;
+    }
+
+    let tabel = document.getElementById("tabelCafele");
+
+    let paragrafBefore = document.createElement("p");
+    paragrafBefore.textContent = "Paragraf adăugat cu JS înaintea tabelului - Bogdan Alexandra";
+    tabel.before(paragrafBefore);
+
+    let paragrafAfter = document.createElement("p");
+    paragrafAfter.textContent = "Paragraf adăugat cu JS după tabel - Bogdan Alexandra";
+    tabel.after(paragrafAfter);
+
+    addedParagraphs = true;
+}

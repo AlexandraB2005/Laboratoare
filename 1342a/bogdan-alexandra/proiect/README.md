@@ -19,4 +19,8 @@ A
 
 
 C
-- am avut o problema cu fundalul - cand schimbam din buton in se schimba initial si vizual si in local storage. daca apasai pe alta pagina se muta inapoi pe default vizual si in localStorage ramanea schimbat -> fix in loc de apelarea fc ca la background document.addEventListener("DOMContentLoaded", applyBackground); (asteapta sa se incarce elementul main si dp apeleaza functia)
+ am avut o problema cu fundalul - cand schimbam din buton in se schimba initial si vizual si in local storage. daca apasai pe alta pagina se muta inapoi pe default vizual si in localStorage ramanea schimbat -> fix in loc de apelarea fc ca la background document.addEventListener("DOMContentLoaded", applyBackground); (asteapta sa se incarce elementul main si dp apeleaza functia)
+
+evenimentul ales pentru adaugarea paragrafelor in pagina2.html: 
+click pe butonul "Adauga paragraf" (onclick -> adaugaElement()). 
+La primul click se adauga cate un paragraf imediat inainte si imediat dupa tabelul "Cateva tipuri de cafea". Urmatoarele click-uri nu mai adauga nimic.
