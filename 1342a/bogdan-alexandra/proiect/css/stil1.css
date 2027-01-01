@@ -133,10 +133,24 @@ tbody tr:nth-child(even) {
     background-color: #DDE3FD;
 }
 
-/*  Footer  */
+
 footer {
     background-color: #0A2299;
     color: #DDE3FD;
     padding: 10px 20px;
     text-align: right;
 }
+
+
+.formAutentificare label {
+    display: inline-block;
+    width: 80px;
+}
+
+.formAutentificare input {
+    padding: 8px;
+    border: 2px solid #0A2299;
+    border-radius: 8px;
+    font: inherit;
+}
+

@@ -14,14 +14,27 @@
   <ul>
     <li><a href="index.html">Acasă</a></li>
     <li><a href="pagina1.html">Teamfight Tactics</a></li>
-    <li><a href="pagina2.html" class="activ">Cafeaua de specialitate</a></li>
-    <li><a href="pagina3.html">Poze personale</a></li>
+    <li><a href="pagina2.html" >Cafeaua de specialitate</a></li>
+    <li><a href="pagina3.html" class="activ">Poze personale</a></li>
     <li><button onclick="changeStyle()" class="button">Schimbă Stilul</button></li>
     <li><button onclick="changeBackground()" class="button">Schimba fundalul</button></li>
   </ul>
 </nav>
 <div id="main">
-    <h2>Galerie foto</h2>
+<h2>Autentificare</h2> 
+    <form class="formAutentificare" onsubmit="autentificare(event)">
+        <label for="username">Nume utilizator:</label>
+        <input type="text" id="username" name="username" required>
+        <br><br>
+        <label for="password">Parola:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <button type="submit" class="button">Autentificare</button>
+        <button type="submit" class="button" onclick="inregistrare()">Înregistrare</button>
+    </form>
+    <div class="formAutentificare " id="mesajAutentificare"></div>
+
+    <h3>Galerie foto</h3>
     <p>
       Această pagină conține câteva dintre pozele mele personale, surprinse în diferite momente și locuri.
     </p>
